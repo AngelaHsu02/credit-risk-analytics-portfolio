@@ -1,0 +1,13 @@
+,coef,std_err
+const,0.1630,3.5329
+new_price,0.5128,0.0627
+age,-0.3398,0.0069
+age_sq,0.0028,0.0001
+abs,0.1296,0.2739
+keyless,0.5441,0.2529
+cruise,0.8965,0.2462
+alloy_wheels,1.2709,0.2542
+led_lights,1.0304,0.2388
+side_airbags,0.4353,0.2539
+platform_B,-0.5626,0.4435
+platform_C,-0.3211,0.7000

@@ -1,0 +1,20 @@
+,"1 full: 9 trim dummies, age^2 raw",2 + age centered,2b + trim dummies centered,"3 final: 3 platforms, age centered"
+abs,2.0,2.0,2.0,1.4
+age,49.2,8.6,8.6,8.5
+age_sq,43.4,2.5,2.5,2.5
+alloy_wheels,2.9,2.9,2.9,2.2
+cruise,3.1,3.1,3.1,2.2
+keyless,2.8,2.8,2.8,1.9
+led_lights,3.1,3.1,3.1,1.7
+new_price,97.1,97.1,97.1,9.0
+platform_B,,,,6.9
+platform_C,,,,15.1
+side_airbags,3.8,3.8,3.8,2.3
+trim_A-R,11.4,11.4,11.4,
+trim_A-V,33.2,33.2,33.2,
+trim_B-G,12.7,12.7,12.7,
+trim_B-R,37.9,37.9,37.9,
+trim_B-V,84.2,84.2,84.2,
+trim_C-G,35.7,35.7,35.7,
+trim_C-R,72.8,72.8,72.8,
+trim_C-V,121.2,121.2,121.2,

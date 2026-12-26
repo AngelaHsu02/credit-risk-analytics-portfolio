@@ -1,0 +1,5 @@
+,r2_adj,max_vif,n_vif_gt_10
+"1 full: 9 trim dummies, age^2 raw",0.9866,121.1929,11.0000
+2 + age centered,0.9866,121.1929,9.0000
+2b + trim dummies centered,0.9866,121.1929,9.0000
+"3 final: 3 platforms, age centered",0.9863,15.1178,1.0000

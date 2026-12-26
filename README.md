@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** | [繁體中文](README.zh-TW.md)
+
 # Credit Risk Analytics Portfolio
 
 **Four consumer-lending risk projects from my time as a Data Analyst in auto-finance credit risk, rebuilt end to end with synthetic data.**

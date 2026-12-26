@@ -1,3 +1,5 @@
+**English** | [繁體中文](README.zh-TW.md)
+
 # 01 · Automated credit review: cutoff strategy
 
 > **Question:** How far can the application-scorecard cutoff be lowered so that more loan applications

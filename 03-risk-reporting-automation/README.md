@@ -1,3 +1,5 @@
+**English** | [繁體中文](README.zh-TW.md)
+
 # 03 · Risk reporting automation: daily, monthly and quarterly
 
 > **Question:** How can the risk team produce daily approval monitoring and monthly and quarterly KRI
